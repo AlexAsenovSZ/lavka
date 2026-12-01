@@ -1,0 +1,12 @@
+
+cd
+
+mkdir .ssh
+
+cd .ssh
+
+ssh-keygen -t ed25519 -C "aleksandar.asenov@zaimov-pl.com"
+
+ssh-add ~/.ssh/id_ed25519
+
+cat id_ed25519.pub
